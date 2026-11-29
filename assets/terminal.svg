@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="572" viewBox="0 0 880 572">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,Menlo,monospace;font-size:15px;white-space:pre}
+.p{fill:#ff2bd6;font-weight:700} .c{fill:#e6fdff;font-weight:600} .o{fill:url(#shine)}
+.k{fill:#ff6be6} .d{fill:#2f6f7a} .hud{fill:none;stroke:#5ef6ff;stroke-width:1.5;opacity:.7}
+.lbl{font-size:11px;fill:#5ef6ff;opacity:.55;letter-spacing:2px}
+</style>
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#0a1a22"/><stop offset="1" stop-color="#03060a"/></radialGradient>
+<linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="320" y2="0">
+<stop offset="0" stop-color="#5ef6ff"/><stop offset=".44" stop-color="#5ef6ff"/><stop offset=".5" stop-color="#ffffff"/><stop offset=".56" stop-color="#5ef6ff"/><stop offset="1" stop-color="#5ef6ff"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-400 0;980 0" dur="5s" repeatCount="indefinite"/></linearGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#5ef6ff" opacity=".06"/></pattern>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ef6ff" stop-opacity="0"/><stop offset=".5" stop-color="#5ef6ff" stop-opacity=".09"/><stop offset="1" stop-color="#5ef6ff" stop-opacity="0"/></linearGradient>
+<filter id="holo" x="-5%" y="-5%" width="110%" height="110%">
+<feGaussianBlur in="SourceGraphic" stdDeviation="1.8" result="b"/>
+<feOffset in="SourceAlpha" dx="1.5" result="o"><animate attributeName="dx" values="1.5;-1;1.5;1.5;2.6;1.5" dur="3.7s" repeatCount="indefinite"/></feOffset>
+<feFlood flood-color="#ff2bd6" flood-opacity=".4"/><feComposite in2="o" operator="in" result="g"/>
+<feMerge><feMergeNode in="g"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="880" height="572" rx="14" fill="url(#bg)"/>
+<path d="M14 32V14H32" class="hud"/><path d="M866 32V14H848" class="hud"/><path d="M14 540V558H32" class="hud"/><path d="M866 540V558H848" class="hud"/>
+<text x="52" y="44" class="lbl">SYS://13CYBERPUNK02 — HOLO-TTY</text>
+<text x="828" y="44" class="lbl" text-anchor="end">ONLINE</text>
+<circle cx="754" cy="40" r="3.5" fill="#ff2bd6"><animate attributeName="opacity" values="1;.15;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<path d="M52 56H828" stroke="#5ef6ff" stroke-opacity=".18"/>
+<g filter="url(#holo)"><animate attributeName="opacity" values="1;1;.82;1;1;.9;1" keyTimes="0;.4;.42;.44;.8;.81;1" dur="4.3s" repeatCount="indefinite"/>
+<text x="52" y="92" class="p" opacity="0"><set attributeName="opacity" to="1" begin="0.80s" fill="freeze"/>$</text>
+<clipPath id="c0"><rect x="68" y="74" height="26" width="0"><animate attributeName="width" values="0;9;18;27;36;45;58" calcMode="discrete" begin="1.15s" dur="0.42s" fill="freeze"/></rect></clipPath>
+<text x="70" y="92" class="c" textLength="54" clip-path="url(#c0)">whoami</text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="1.97s" fill="freeze"/><text x="70" y="116" class="o" textLength="432">Салават — fullstack-разработчик · .NET + Angular</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="2.06s" fill="freeze"/><text x="70" y="140" class="o" textLength="558">делаю web-приложения, автоматизирую рутину, сам поднимаю инфру</text></g>
+<text x="52" y="188" class="p" opacity="0"><set attributeName="opacity" to="1" begin="2.40s" fill="freeze"/>$</text>
+<clipPath id="c1"><rect x="68" y="170" height="26" width="0"><animate attributeName="width" values="0;9;18;27;36;45;54;63;72;81;90;99;108;121" calcMode="discrete" begin="2.75s" dur="0.84s" fill="freeze"/></rect></clipPath>
+<text x="70" y="188" class="c" textLength="117" clip-path="url(#c1)">cat stack.yml</text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="3.99s" fill="freeze"/><text x="70" y="212" class="k" textLength="63">backend</text><text x="160" y="212" class="d">→</text><text x="187" y="212" class="o" textLength="288">C# · ASP.NET Core · Blazor · JWT</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="4.08s" fill="freeze"/><text x="70" y="236" class="k" textLength="72">frontend</text><text x="160" y="236" class="d">→</text><text x="187" y="236" class="o" textLength="342">TypeScript · Angular · RxJS · Tailwind</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="4.17s" fill="freeze"/><text x="70" y="260" class="k" textLength="45">infra</text><text x="160" y="260" class="d">→</text><text x="187" y="260" class="o" textLength="405">Linux · Nginx · Apache · Cloudflare · OpenWrt</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="4.26s" fill="freeze"/><text x="70" y="284" class="k" textLength="45">ci/cd</text><text x="160" y="284" class="d">→</text><text x="187" y="284" class="o" textLength="360">Git · GitHub Actions · PowerShell · YAML</text></g>
+<text x="52" y="332" class="p" opacity="0"><set attributeName="opacity" to="1" begin="4.60s" fill="freeze"/>$</text>
+<clipPath id="c2"><rect x="68" y="314" height="26" width="0"><animate attributeName="width" values="0;9;18;27;36;45;54;63;72;81;90;99;112" calcMode="discrete" begin="4.95s" dur="0.78s" fill="freeze"/></rect></clipPath>
+<text x="70" y="332" class="c" textLength="108" clip-path="url(#c2)">status --now</text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="6.13s" fill="freeze"/><text x="70" y="356" class="o" textLength="432">• строю web-приложения на ASP.NET Core + Angular</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="6.22s" fill="freeze"/><text x="70" y="380" class="o" textLength="396">• прокачиваюсь на Codewars и Microsoft Learn</text></g>
+<text x="52" y="428" class="p" opacity="0"><set attributeName="opacity" to="1" begin="6.56s" fill="freeze"/>$</text>
+<clipPath id="c3"><rect x="68" y="410" height="26" width="0"><animate attributeName="width" values="0;9;18;27;36;45;54;63;72;81;90;99;108;117;130" calcMode="discrete" begin="6.91s" dur="0.90s" fill="freeze"/></rect></clipPath>
+<text x="70" y="428" class="c" textLength="126" clip-path="url(#c3)">ping --contact</text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="8.21s" fill="freeze"/><text x="70" y="452" class="k" textLength="72">telegram</text><text x="160" y="452" class="d">→</text><text x="187" y="452" class="o" textLength="108">@cyberpunk92</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="8.30s" fill="freeze"/><text x="70" y="476" class="k" textLength="36">mail</text><text x="160" y="476" class="d">→</text><text x="187" y="476" class="o" textLength="189">salawat1302@gmail.com</text></g>
+<text x="52" y="524" class="p" opacity="0"><set attributeName="opacity" to="1" begin="8.64s" fill="freeze"/>$</text>
+<rect width="9" height="18" fill="#5ef6ff" x="-50" y="-50"><set attributeName="y" to="78" begin="0.80s" fill="freeze"/><set attributeName="x" to="70" begin="0.80s" fill="freeze"/><animate attributeName="x" values="70;79;88;97;106;115;124" calcMode="discrete" begin="1.15s" dur="0.42s" fill="freeze"/><set attributeName="y" to="174" begin="2.40s" fill="freeze"/><set attributeName="x" to="70" begin="2.40s" fill="freeze"/><animate attributeName="x" values="70;79;88;97;106;115;124;133;142;151;160;169;178;187" calcMode="discrete" begin="2.75s" dur="0.84s" fill="freeze"/><set attributeName="y" to="318" begin="4.60s" fill="freeze"/><set attributeName="x" to="70" begin="4.60s" fill="freeze"/><animate attributeName="x" values="70;79;88;97;106;115;124;133;142;151;160;169;178" calcMode="discrete" begin="4.95s" dur="0.78s" fill="freeze"/><set attributeName="y" to="414" begin="6.56s" fill="freeze"/><set attributeName="x" to="70" begin="6.56s" fill="freeze"/><animate attributeName="x" values="70;79;88;97;106;115;124;133;142;151;160;169;178;187;196" calcMode="discrete" begin="6.91s" dur="0.90s" fill="freeze"/><set attributeName="y" to="510" begin="8.64s" fill="freeze"/><set attributeName="x" to="70" begin="8.64s" fill="freeze"/><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite"/></rect>
+</g>
+<rect width="880" height="572" rx="14" fill="url(#scan)" pointer-events="none"/>
+<rect width="880" height="120" fill="url(#beam)"><animate attributeName="y" values="-120;572" dur="6s" repeatCount="indefinite"/></rect>
+</svg>
