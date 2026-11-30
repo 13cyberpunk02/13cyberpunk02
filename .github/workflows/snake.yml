@@ -27,7 +27,11 @@ jobs:
         env:
           # для учёта приватных контрибуций замени на свой PAT: secrets.PROFILE_TOKEN
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/activity.py ${{ github.repository_owner }} dist/activity.svg
+        run: |
+          python3 .github/scripts/activity.py ${{ github.repository_owner }} "$RUNNER_TEMP/activity.svg"
+          # dist/ создан контейнером snk от root — копируем через sudo
+          sudo mkdir -p dist
+          sudo cp "$RUNNER_TEMP/activity.svg" dist/activity.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
