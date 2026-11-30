@@ -22,7 +22,7 @@
 <h3><code>$ git log --graph</code></h3>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=13cyberpunk02&bg_color=05080d&color=a8f8ff&line=5ef6ff&point=ff2bd6&area=true&area_color=5ef6ff&hide_border=true&custom_title=%24%20activity%20--last%3D30d" alt="activity"/>
+  <img width="100%" src="https://raw.githubusercontent.com/13cyberpunk02/13cyberpunk02/output/activity.svg" alt="activity"/>
 </p>
 
 <p align="center">
