@@ -1,8 +1,8 @@
-name: snake
+name: profile-assets
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -14,12 +14,20 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg?color_snake=#ff2bd6&color_dots=#e6fdff,#a8f8ff,#5ef6ff,#14a3b8,#0f6b7a
             dist/github-snake-dark.svg?color_snake=#ff2bd6&color_dots=#0b141a,#0b3a44,#0f6b7a,#14a3b8,#5ef6ff
+
+      - name: Activity graph
+        env:
+          # для учёта приватных контрибуций замени на свой PAT: secrets.PROFILE_TOKEN
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/activity.py ${{ github.repository_owner }} dist/activity.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
